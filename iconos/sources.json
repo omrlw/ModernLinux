@@ -1,0 +1,170 @@
+{
+  "retrieved_at": "2026-07-22",
+  "policy": "official-provider-assets-only; no locally installed icons or icon themes",
+  "assets": [
+    {
+      "id": "affinity",
+      "application": "Affinity",
+      "provider": "Canva / Affinity",
+      "source_kind": "official-site-app-icon",
+      "source_page": "https://www.affinity.studio/",
+      "source_url": "https://static.canva.com/domain-assets/affinity/static/images/android-192x192-2.png",
+      "original_file": "originales/affinity.png",
+      "original_resolution": "192x192",
+      "original_sha256": "ef4d85682006bdf5d2b71084f2883eeb0cb3ddfa916c38033b161938aeeffcae"
+    },
+    {
+      "id": "chatgpt",
+      "application": "ChatGPT",
+      "provider": "OpenAI OpCo, LLC",
+      "source_kind": "official-publisher-app-store-artwork",
+      "source_page": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/f0/42/02f0428f-7ab7-59fa-6c9d-b386aa26db60/AppIcon-0-0-1x_U007epad-0-0-0-1-0-P3-85-220.png/1024x1024bb.png",
+      "original_file": "originales/chatgpt.png",
+      "original_resolution": "1024x1024",
+      "original_sha256": "9f60369da58d64c3a2ff4b4650f2de1b70128be1c20791089972720fa15788c6"
+    },
+    {
+      "id": "davinci-resolve",
+      "application": "DaVinci Resolve",
+      "provider": "Blackmagic Design Inc",
+      "source_kind": "official-mac-app-store-artwork",
+      "source_page": "https://apps.apple.com/us/app/davinci-resolve/id571213070?mt=12",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/9b/67/d29b6739-5dd5-09f1-ef29-a8b6b84ed78b/Resolve.png/1024x1024bb.png",
+      "original_file": "originales/davinci-resolve.png",
+      "original_resolution": "1024x1024",
+      "original_sha256": "0ec567cf5fc631d848514bece5c7be10b895c6f5fa447ca5971546269d348dc3"
+    },
+    {
+      "id": "discord",
+      "application": "Discord",
+      "provider": "Discord Inc.",
+      "source_kind": "official-publisher-app-store-artwork",
+      "source_page": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/9d/a9/1b9da957-4d3d-608d-4d49-9af612a67c22/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "original_file": "originales/discord.png",
+      "original_resolution": "1024x1024",
+      "original_sha256": "256cc6d643a35ee84e5481bc6d304a22aa8c14bdc2f4a758bf5f144946d9fb42"
+    },
+    {
+      "id": "dolphin",
+      "application": "KDE Dolphin",
+      "provider": "KDE",
+      "source_kind": "official-source-repository",
+      "source_page": "https://invent.kde.org/system/dolphin",
+      "source_url": "https://invent.kde.org/system/dolphin/-/raw/ff53e05b16aabd9d63b0e5df9e0b40dd81dc6aa9/src/icons/org.kde.dolphin.svg",
+      "source_revision": "ff53e05b16aabd9d63b0e5df9e0b40dd81dc6aa9",
+      "original_file": "originales/dolphin.svg",
+      "original_resolution": "vector",
+      "original_sha256": "4db296fd17d2e1a47602a60708afb2850e4f94330990102b7a512c76b68ec9ce"
+    },
+    {
+      "id": "figma",
+      "application": "Figma",
+      "provider": "Figma, Inc.",
+      "source_kind": "official-macos-installer",
+      "source_page": "https://help.figma.com/hc/en-us/articles/1500012289622-Deploy-Figma-on-macOS",
+      "source_url": "https://desktop.figma.com/mac-installer/Figma.zip",
+      "archive_member": "Figma.app/Contents/Resources/icon.icns",
+      "installer_version": "126.6.14",
+      "original_file": "originales/figma.icns",
+      "original_resolution": "ICNS with 1024x1024 representation",
+      "original_sha256": "6ae0742034b3c307ea13750678bfbccd613e4f58c56c9c56eb66bfd9fa6c4314"
+    },
+    {
+      "id": "ghostty",
+      "application": "Ghostty",
+      "provider": "Ghostty",
+      "source_kind": "official-source-repository-macos-appicon",
+      "source_page": "https://github.com/ghostty-org/ghostty",
+      "source_url": "https://raw.githubusercontent.com/ghostty-org/ghostty/ab0b9da9e88fcb4b0533a1854e84628f663930af/macos/Assets.xcassets/AppIconImage.imageset/macOS-AppIcon-1024px.png",
+      "source_revision": "ab0b9da9e88fcb4b0533a1854e84628f663930af",
+      "original_file": "originales/ghostty.png",
+      "original_resolution": "1024x1024",
+      "original_sha256": "a4597f2fe758e643533b3f55cc144bc872ba1a48cc37f4171370b1a33b6ee0ee"
+    },
+    {
+      "id": "google-chrome",
+      "application": "Google Chrome",
+      "provider": "Google",
+      "source_kind": "official-product-site-vector",
+      "source_page": "https://www.google.com/chrome/",
+      "source_url": "https://www.google.com/chrome/static/images/chrome-logo-m100.svg",
+      "original_file": "originales/google-chrome.svg",
+      "original_resolution": "vector",
+      "original_sha256": "1357dd965397a99cbc937ddd2345a9897d527f7229c8b0f2aeebac97680cc66d"
+    },
+    {
+      "id": "shelly",
+      "application": "Shelly ALPM",
+      "provider": "Seafoam Labs",
+      "source_kind": "official-source-repository",
+      "source_page": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+      "source_url": "https://raw.githubusercontent.com/Seafoam-Labs/Shelly-ALPM/6324c292eb2c24a53873419bea03fb78cf6756bf/Shelly.Gtk/Assets/shellylogo.png",
+      "source_revision": "6324c292eb2c24a53873419bea03fb78cf6756bf",
+      "original_file": "originales/shelly.png",
+      "original_resolution": "256x256",
+      "original_sha256": "b5c0013e3d5813553c8846d79c9ebd6430ed6dd141dd88fc4cd76ba0ab92b5f6"
+    },
+    {
+      "id": "steam",
+      "application": "Steam",
+      "provider": "Valve Corporation",
+      "source_kind": "official-linux-desktop-package",
+      "source_page": "https://repo.steampowered.com/steam/",
+      "source_url": "https://repo.steampowered.com/steam/archive/stable/steam-launcher_1.0.0.87_amd64.deb",
+      "archive_member": "usr/share/icons/hicolor/256x256/apps/steam.png",
+      "package_version": "1.0.0.87",
+      "original_file": "originales/steam.png",
+      "original_resolution": "256x256",
+      "original_sha256": "b7087da76b8315024887b9a9313be5b9e6ba87d25eb624eac2d6542a823bb87d"
+    },
+    {
+      "id": "system-settings",
+      "application": "KDE System Settings",
+      "provider": "KDE",
+      "source_kind": "official-breeze-icons-repository",
+      "source_page": "https://invent.kde.org/frameworks/breeze-icons",
+      "source_url": "https://invent.kde.org/frameworks/breeze-icons/-/raw/f8d528544fae6b014033fb9ff5a9d2b888cb45b4/icons/apps/48/systemsettings.svg",
+      "source_revision": "f8d528544fae6b014033fb9ff5a9d2b888cb45b4",
+      "original_file": "originales/system-settings.svg",
+      "original_resolution": "vector (48x48 viewBox)",
+      "original_sha256": "6a5d2c429fb37bad21211ddaf2199c5b00b09428d38f79d5dfeed331e26b100c"
+    },
+    {
+      "id": "telegram",
+      "application": "Telegram",
+      "provider": "Telegram Messenger LLP",
+      "source_kind": "official-mac-app-store-artwork",
+      "source_page": "https://apps.apple.com/us/app/telegram/id747648890?mt=12",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/3f/ed/963fed86-cf3a-7d27-8126-ab41ea835ef1/AppIcon-0-0-85-220-0-0-6-0-2x-sRGB.png/1024x1024bb.png",
+      "original_file": "originales/telegram.png",
+      "original_resolution": "1024x1024",
+      "original_sha256": "429aca06478de5f7f24affec88c0665f674a96e583335a5ccb87ea904de7f85b"
+    },
+    {
+      "id": "visual-studio-code",
+      "application": "Visual Studio Code",
+      "provider": "Microsoft",
+      "source_kind": "official-brand-kit",
+      "source_page": "https://code.visualstudio.com/brand",
+      "source_url": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip",
+      "archive_member": "visual-studio-code-icons/vscode.svg",
+      "original_file": "originales/visual-studio-code.svg",
+      "original_resolution": "vector",
+      "original_sha256": "74ad401c6487a0dc5af1f6b2935556ab2d3553ae45effc7e1697b4d117d046b6"
+    },
+    {
+      "id": "zen-browser",
+      "application": "Zen Browser",
+      "provider": "Zen Browser",
+      "source_kind": "official-source-repository-macos-logo",
+      "source_page": "https://github.com/zen-browser/desktop",
+      "source_url": "https://raw.githubusercontent.com/zen-browser/desktop/c5373ee093d76ca44dbf4849f24a36f475bc996d/configs/branding/release/logo-mac.png",
+      "source_revision": "c5373ee093d76ca44dbf4849f24a36f475bc996d",
+      "original_file": "originales/zen-browser.png",
+      "original_resolution": "1024x1024",
+      "original_sha256": "4c5a5e83b607d27e26ba46d925646dfeb38cc86c2f20f9dcaac0c4caf3ac7f4d"
+    }
+  ]
+}

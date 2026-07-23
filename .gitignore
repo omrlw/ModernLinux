@@ -1,0 +1,11 @@
+/build/
+/.cache/
+/.qt/
+/.vscode/
+/.idea/
+*.user
+*.swp
+compile_commands.json
+*.qcow2
+*.iso
+*.part
